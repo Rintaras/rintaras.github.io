@@ -354,7 +354,7 @@ export const timelineEvents: TimelineEvent[] = [
   {
     year: '2026.November',
     title: '3-shake Inc.',
-    description: 'SREインターンとして、Kubernetesクラスタのトラブルシューティングに取り組みました。',
+    description: '1ヶ月間のSREインターンに参加し、Kubernetesクラスタのトラブルシューティングに取り組みました。',
     image: 'https://d2v9k5u4v94ulw.cloudfront.net/assets/images/5076589/original/a8f69e0b-b288-47a2-b3e2-59b059ef3c53?1590468986',
     links: [
       {
