@@ -289,7 +289,7 @@ export const timelineEvents: TimelineEvent[] = [
   {
     year: '2026.June ~',
     title: 'SCIEN, Inc.',
-    description: '東大 松尾研発AIスタートアップにて長期インターン。受託開発のプロジェクトにて機械学習エンジニア、バックエンドエンジニアとして就業中。',
+    description: '東大 松尾研発AIスタートアップと業務委託契約を締結。受託開発のプロジェクトにて機械学習エンジニア、バックエンドエンジニアとして就業中。',
     image: 'https://pbs.twimg.com/profile_images/1894733318588858368/4XN-6jYz_400x400.jpg',
     links: [
       {
