@@ -244,7 +244,7 @@ export const timelineEvents: TimelineEvent[] = [
   {
     year: '2026.April',
     title: '日本大学大学院',
-    description: ' 工学研究科　情報工学専攻　修士課程入学。ネットワーク分野にて研究を継続',
+    description: '工学研究科 情報工学専 博士前期課程に進学。ネットワーク分野にて研究を継続',
     image: 'https://www.ce.nihon-u.ac.jp/nue/wp-content/uploads/2025/09/news_thumbnail.jpg',
   },
   {
