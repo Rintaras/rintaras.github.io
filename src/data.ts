@@ -24,7 +24,7 @@ export const projects: Project[] = [
     duration: '2026.04',
     role: 'アーキテクチャ設計・3D表現・UI実装',
     technologies: ['Vue', 'Three.js', 'Go', 'Redis', 'AWS', 'Terraform'],
-    demoUrl: 'https://motiondile.net/',
+    demoUrl: 'https://motiondile.net',
     githubUrl: 'https://github.com/NUMaters/WaniAR',
     screenshots: [MOTION_DILE_COVER_IMAGE]
   },
