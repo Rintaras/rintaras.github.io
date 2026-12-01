@@ -77,6 +77,17 @@ export const projects: Project[] = [
     screenshots: [
       'https://rintarasportfolio.s3.ap-northeast-1.amazonaws.com/TripMateImage.png'
     ]
+  },
+  {
+    id: 'goalmap',
+    title: 'GoalMap - 学習サポートAI',
+    description: '学習目標を入力すると、AIがタスクと期限を含むロードマップを作成します。期限内に達成した計画を成功事例として共有し、次の学習者が自分の計画に活かせるようにしました。',
+    image: 'https://ptera-publish.topaz.dev/project/01K0051DWS5KPCPN4S7KYP6D9E.jpeg',
+    duration: '2025.07',
+    role: 'ハッカソン開発',
+    technologies: ['AWS', 'Docker', 'Go', 'React', 'Terraform'],
+    demoUrl: 'https://topaz.dev/projects/5e95ab57f6578a013a8a',
+    screenshots: ['https://ptera-publish.topaz.dev/project/01K003K0A9YA8BX4623623CD9E.gif']
   }
 ];
 
