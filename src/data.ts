@@ -277,7 +277,7 @@ export const timelineEvents: TimelineEvent[] = [
   {
     year: '2026.June',
     title: 'CyberAgent, Inc. / Colorful Palette Inc.',
-    description: 'CA Tech JobにてサーバーサイドエンジニアとしてColorful Paletteの新規プロジェクトに参画し、新規機能開発や社内向けツールの開発に従事',
+    description: 'CA Tech Jobに1ヶ月間参加し、Colorful Paletteの新規プロジェクトでサーバーサイドエンジニアとして、新機能と社内向けツールの開発を担当しました。',
     image: 'https://img.neirong.plus/o/44/16/441606706a6511efb2bf7515a302c126.png',
     links: [
       {
