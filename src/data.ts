@@ -70,7 +70,7 @@ export const projects: Project[] = [
     id: 'Teamder',
     title: 'Teamder',
     description: '初めてのネイティブアプリ開発。技術を語り合ったり、共同開発を気軽に募集できるエンジニア同士のマッチングを目的としたアプリを開発しました。',
-    image: 'https://topaz.dev/_next/image?url=https%3A%2F%2Fptera-publish.topaz.dev%2Fproject%2F01JPQKCCDN8HCNFG96E7WKB8TN.jpeg&w=3840&q=75',
+    image: 'https://ptera-publish.topaz.dev/project/01JPQKCCDN8HCNFG96E7WKB8TN.jpeg',
     duration: '2025.03',
     role: 'リードデベロッパー',
     technologies: ['React-Native', 'Expo', 'AWS'],
