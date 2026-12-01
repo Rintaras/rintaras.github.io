@@ -131,7 +131,7 @@ export const timelineEvents: TimelineEvent[] = [
     year: '2024.October',
     title: 'MaTech',
     description: '学生エンジニア団体に加入する',
-    image: 'https://dfs38zlnglmbd.cloudfront.net/assets/logo-520fec39.png',
+    image: 'https://pbs.twimg.com/profile_images/1882616578027798528/8rJTMkEu_400x400.jpg',
     links: [
       {
         url: 'https://x.com/G8e8a',
@@ -347,6 +347,18 @@ export const timelineEvents: TimelineEvent[] = [
     links: [
       {
         url: 'https://www.gmo.media/',
+        label: '公式サイト'
+      }
+    ],
+  },
+  {
+    year: '2026.November',
+    title: '3-shake Inc.',
+    description: 'SREインターンとして、Kubernetesクラスタのトラブルシューティングに取り組みました。',
+    image: 'https://d2v9k5u4v94ulw.cloudfront.net/assets/images/5076589/original/a8f69e0b-b288-47a2-b3e2-59b059ef3c53?1590468986',
+    links: [
+      {
+        url: 'https://3-shake.com/',
         label: '公式サイト'
       }
     ],
