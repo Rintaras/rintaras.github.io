@@ -342,7 +342,7 @@ export const timelineEvents: TimelineEvent[] = [
   {
     year: '2026.September',
     title: 'GMO Media, Inc.',
-    description: '教育プラットフォーム「コエテコ カレッジ」のAI機能拡張に、4日間のインターンで取り組みました。実装から本番リリースまで経験しました。',
+    description: '教育プラットフォーム「コエテコ カレッジ」のAI機能拡張に、5日間のインターンで取り組みました。実装から本番リリースまで経験しました。',
     image: 'https://www.gmo.media/wp-content/uploads/2023/12/logo-header-gmom.png',
     links: [
       {
