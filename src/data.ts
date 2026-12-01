@@ -32,7 +32,7 @@ export const projects: Project[] = [
     id: 'ai-iot-device',
     title: 'AI搭載IoTデバイス',
     description: '大学の友人5名で全員ハッカソン初参加の中挑みました。慣れない短期開発、触れたことの無いAWS、初のIoT開発と様々な壁がある中、企業賞をいただくことができました。',
-    image: 'https://topaz.dev/_next/image?url=https%3A%2F%2Fptera-publish.topaz.dev%2Fproject%2F01JEHDFZEVWFY0MSJXM5332F1V.png&w=3840&q=75',
+    image: 'https://ptera-publish.topaz.dev/project/01JEHDFZEVWFY0MSJXM5332F1V.png',
     duration: '2024.12',
     role: 'ハッカソン開発',
     technologies: ['RasberryPi', 'Python', 'AWS IoTcore'],
