@@ -322,7 +322,10 @@ function App() {
                         </div>
                       </div>
                       <div className="p-6">
-                        <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+                        <h3 className="text-xl font-semibold mb-2">
+                          <span className="whitespace-nowrap text-base font-medium text-gray-400">{project.duration.replace(/\.0(?=\d$)/, '.')} |</span>{' '}
+                          {project.title}
+                        </h3>
                         <div className="flex flex-wrap gap-2">
                           {project.technologies.map((tech) => (
                             <span
